@@ -36,8 +36,6 @@ import ImportModal from './components/ImportModal';
 import SettingsModal from './components/SettingsModal';
 
 // --- 配置项 ---
-// 项目核心仓库地址
-const GITHUB_REPO_URL = 'https://github.com/aabacada/CloudNav-abcd';
 
 const LOCAL_STORAGE_KEY = 'cloudnav_data_cache';
 const AUTH_KEY = 'cloudnav_auth_token';
@@ -1106,17 +1104,16 @@ function App() {
                  {authToken ? <span className="text-green-600">已同步</span> : <span className="text-amber-500">离线</span>}
                </div>
 
-               <a 
-                 href={GITHUB_REPO_URL} 
-                 target="_blank" 
-                 rel="noopener noreferrer"
+               <div
                  className="flex items-center gap-1 text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 transition-colors"
-                 title="Fork this project on GitHub"
+                 title="OLDFish"
                >
                  <GitFork size={14} />
-                 <span>Fork 项目 v1.1</span>
-               </a>
+                 <span>OLDFish</span>
+               </div>
+
             </div>
+
         </div>
       </aside>
 
